@@ -1,4 +1,4 @@
-Welcome to the RadioPresets wiki - consider this as more of a table of contents to get to the various README files scattered throughout this repository.
+Welcome to the RadioPresets wiki - consider this as more of a table of contents to get to the various README files scattered throughout this repository. Very much a work in progress.
 
 ## The Radios
 * [Yaesu FT-8800R - My primary radio](https://github.com/joshbuhler/RadioPresets/blob/master/Presets/Yaesu_FT-8800R/FT-8800_README.md)
